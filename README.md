@@ -6,7 +6,7 @@ Click the image below to watch demo.
 [![Demo GIF](Demo/demo_thumbnail.png)](https://youtu.be/yXaazLgSs8A)
 
 ## Description
-This project is a hybrid search Flask application that integrates traditional full-text (lexical/BM25) search with semantic (neural sparse embeddings) search. It also provides autocomplete functionality for an improved search experience.
+This project is a hybrid search Flask application that integrates traditional full-text (lexical/BM25) search with semantic (neural sparse embeddings) search. It also includes autocomplete functionality.
 
 ### Inspiration:  
 1. The project is an adaptation/extension of the [Elastic Search app](https://github.com/elastic/elasticsearch-labs/tree/main/example-apps/search-tutorial/v3/search-tutorial) in elasticsearch-labs.
