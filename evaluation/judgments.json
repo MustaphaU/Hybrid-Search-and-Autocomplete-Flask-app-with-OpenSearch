@@ -1,0 +1,422 @@
+[
+  {
+    "id": "q01",
+    "query": "How many days do I have to go into the office from May 2023?",
+    "grades": {
+      "d01": 1,
+      "d02": 1,
+      "d03": 3,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q02",
+    "query": "What office attendance schedule did we introduce in spring 2022?",
+    "grades": {
+      "d01": 1,
+      "d02": 3,
+      "d03": 1,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q03",
+    "query": "Who signs off if I want to work remotely full time?",
+    "grades": {
+      "d01": 3,
+      "d02": 1,
+      "d03": 1,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q04",
+    "query": "Can I carry unused days off into the next year?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 3,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q05",
+    "query": "Who owns software I write at home on my own laptop after work?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 3,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q06",
+    "query": "What evidence of vaccination do I need before bringing my dog to work?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 3,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q07",
+    "query": "Where can I report unethical conduct without retaliation?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 3,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 1
+    }
+  },
+  {
+    "id": "q08",
+    "query": "How do I update the amount of Canadian income tax withheld from my pay?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 3,
+      "d15": 2
+    }
+  },
+  {
+    "id": "q09",
+    "query": "I just joined the company. How do I enroll my family in benefits?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 3
+    }
+  },
+  {
+    "id": "q10",
+    "query": "What distinguishes a senior developer from a principal engineer?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 3,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 1,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q11",
+    "query": "How is an IT salary band set and checked against the external market?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 3,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q12",
+    "query": "If my performance is below expectations, how is an improvement plan handled?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 3,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q13",
+    "query": "Who leads the European sales team?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 3,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q14",
+    "query": "What revenue and customer retention targets did sales set for FY2024?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 3,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q15",
+    "query": "How can an engineer help a sales rep prepare for a technical customer demo?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 1,
+      "d05": 0,
+      "d06": 0,
+      "d07": 3,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 1,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q16",
+    "query": "Which policies explain how employee evaluations affect bonuses and promotions?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 1,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 3,
+      "d12": 0,
+      "d13": 3,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q17",
+    "query": "What changed in the weekly office schedule between 2022 and 2023?",
+    "grades": {
+      "d01": 1,
+      "d02": 3,
+      "d03": 3,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 0
+    }
+  },
+  {
+    "id": "q18",
+    "query": "What paperwork and benefits tasks should I complete when I start a new job here?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 2,
+      "d15": 3
+    }
+  },
+  {
+    "id": "q19",
+    "query": "What should my home workstation include and who supplies the laptop?",
+    "grades": {
+      "d01": 3,
+      "d02": 0,
+      "d03": 0,
+      "d04": 0,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 0,
+      "d12": 0,
+      "d13": 0,
+      "d14": 0,
+      "d15": 1
+    }
+  },
+  {
+    "id": "q20",
+    "query": "How does the company reward good performance in sales and IT?",
+    "grades": {
+      "d01": 0,
+      "d02": 0,
+      "d03": 0,
+      "d04": 3,
+      "d05": 0,
+      "d06": 0,
+      "d07": 0,
+      "d08": 0,
+      "d09": 0,
+      "d10": 0,
+      "d11": 2,
+      "d12": 0,
+      "d13": 3,
+      "d14": 0,
+      "d15": 0
+    }
+  }
+]

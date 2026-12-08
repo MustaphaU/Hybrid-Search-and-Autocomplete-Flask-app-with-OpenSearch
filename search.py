@@ -12,7 +12,7 @@ load_dotenv()
 class Search:
     def __init__(self):
         self.ops = OpenSearch(
-            hosts=[{"host": "localhost", "port": 19200}],
+            hosts=[{"host": "localhost", "port": int(os.getenv("OPENSEARCH_PORT", "19200"))}],
             http_compress=True,
             http_auth=(
                 os.getenv("OPENSEARCH_ADMIN_USER"),

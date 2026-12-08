@@ -29,6 +29,9 @@
         <ul id="autocomplete-dropdown" class="dropdown-menu"
           style="width:100%; display:none; position:absolute; z-index:1000;"></ul>
       </div>
+      {% if config.RERANK_AVAILABLE %}
+      <label><input type="checkbox" name="rerank" value="1" {% if rerank_requested %}checked{% endif %}> Rerank search results</label>
+      {% endif %}
     </form>
 
     {% if results %}
@@ -39,6 +42,7 @@
         <h6 class="mt-3">{{ agg }}</h6>
         {% for key, count in aggs[agg].items() %}
         <form method="POST">
+          {% if rerank_requested %}<input type="hidden" name="rerank" value="1">{% endif %}
           <input type="hidden" name="query" value="{{ agg|lower }}:{{key}} {{ query }}">
           <button type="submit" class="btn btn-link btn-sm" {% if aggs[agg]|length==1 %} disabled{% endif %}>{{ key }}
             ({{ count }})</button>
@@ -59,6 +63,7 @@
           {% if from_ + results|length < total %}
           <div class="col-sm-auto my-auto">
             <form method="POST">
+              {% if rerank_requested %}<input type="hidden" name="rerank" value="1">{% endif %}
               <input type="hidden" name="query" value="{{ query }}">
               <input type="hidden" name="from_" value="{{ from_ + results|length }}">
               <button type="submit" class="btn btn-primary">Next page →</button>

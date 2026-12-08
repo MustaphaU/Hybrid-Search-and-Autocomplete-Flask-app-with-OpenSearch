@@ -1,8 +1,10 @@
+import os
 import re
 from flask import Flask, render_template, request, jsonify
 from search import Search
 
 app = Flask(__name__)
+app.config["RERANK_AVAILABLE"] = bool(os.getenv("CROSS_ENCODER_DIR"))
 ops = Search()
 
 
@@ -42,12 +44,7 @@ def extract_filters(query):
     return {"filter": filters}, query
 
 
-@app.post("/")
-def handle_search():
-    query = request.form.get("query", "")
-    filters, parsed_query = extract_filters(query)
-    from_ = request.form.get("from_", type=int, default=0)
-
+def build_search_query(parsed_query, filters):
     if parsed_query.strip():
         lex_query = {
             "bool": {
@@ -95,6 +92,21 @@ def handle_search():
     else:
         search_query = {"bool": {"must": [{"match_all": {}}], **filters}}
 
+    return search_query
+
+
+@app.post("/")
+def handle_search():
+    query = request.form.get("query", "")
+    filters, parsed_query = extract_filters(query)
+    from_ = request.form.get("from_", type=int, default=0)
+
+    rerank_requested = (
+        bool(parsed_query.strip())
+        and request.form.get("rerank") == "1"
+        and bool(os.getenv("CROSS_ENCODER_DIR"))
+    )
+    search_query = build_search_query(parsed_query, filters)
     results = ops.search(
         query=search_query,
         aggs={
@@ -111,9 +123,18 @@ def handle_search():
                 },
             },
         },
-        size=5,
-        from_=from_,
+        size=20 if rerank_requested else 5,
+        from_=0 if rerank_requested else from_,
     )
+
+    hits = results["hits"]["hits"]
+    total = results["hits"]["total"]["value"]
+    if rerank_requested:
+        from reranker import rerank
+
+        hits = rerank(parsed_query, hits, os.environ["CROSS_ENCODER_DIR"])
+        total = len(hits)
+        hits = hits[from_:from_ + 5]
 
     # Process aggregations
     aggs = {
@@ -130,10 +151,11 @@ def handle_search():
 
     return render_template(
         "index.html",
-        results=results["hits"]["hits"],
+        results=hits,
         query=query,
         from_=from_,
-        total=results["hits"]["total"]["value"],
+        total=total,
+        rerank_requested=rerank_requested,
         aggs=aggs,
     )
 
